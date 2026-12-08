@@ -5688,7 +5688,7 @@ __metadata:
     motion: "npm:^12.43.0"
     next: "npm:^16.4.5"
     next-themes: "npm:^0.4.6"
-    pokenode-ts: "npm:^1.20.0"
+    pokenode-ts: "npm:^5.0.0"
     postcss: "npm:^8.5.32"
     prettier: "npm:^3.9.10"
     prettier-plugin-tailwindcss: "npm:^0.8.1"
@@ -8509,13 +8509,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"pokenode-ts@npm:^1.20.0":
-  version: 1.20.0
-  resolution: "pokenode-ts@npm:1.20.0"
-  peerDependencies:
-    axios: ^1.4.0
-    axios-cache-interceptor: ^1.2.0
-  checksum: 10/5640a8a938cbc5b688a81bc078a57ed6ecff10bec80b8be6bd7b1777ef4caf8dbf8b7d5583a1b345d18676acd6caf508ceeb3d8b53dd644ca82c46a7fd58989b
+"pokenode-ts@npm:^5.0.0":
+  version: 5.0.3
+  resolution: "pokenode-ts@npm:5.0.3"
+  checksum: 10/a3b70b35c6d3dd50595f092c89e31392cf3e451935539cda0f5180cd5a41f72798dfd30cfcd2ca98cf03657fb2e67acc952e38335aa1af9de705e66c0a5fe1ca
   languageName: node
   linkType: hard
 
